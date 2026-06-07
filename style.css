@@ -1,0 +1,64 @@
+/* Reset CSS cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Bắt buộc để Box Model dễ kiểm soát hơn */
+}
+
+/* Kế thừa (Inheritance) - body sẽ truyền font-family và line-height cho các phần tử con */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #35424a;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Các Container để chia bố cục */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+}
+
+/* Box Model Thực Hành */
+.box {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto; /* Margin cách xung quanh */
+    padding: 20px; /* Padding đẩy nội dung vào trong */
+    border: 5px solid #e8491d; /* Border viền ngoài */
+    background-color: #ddd;
+}
+
+/* Selectors và Mức Độ Ưu Tiên (Cascade / Specificity) */
+p {
+    color: #555; /* Element selector */
+}
+
+.highlight {
+    color: green; /* Class selector: mạnh hơn Element */
+}
+
+.text-primary {
+    color: blue; /* Nếu nằm dưới class highlight, nó sẽ đè lên theo Cascade */
+}
+
+#special-text {
+    color: red; /* ID selector: cực mạnh, đè lên Class và Element */
+    font-weight: bold;
+}
+
+/* Tính kế thừa riêng cho thẻ section #inheritance */
+.text-center {
+    text-align: center;
+    color: purple; /* Các thẻ <p> bên trong sẽ kết thừa màu này trừ khi <p> tự định nghĩa màu */
+}

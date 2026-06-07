@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PBT 03 - CSS Core</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bài Tập CSS Core</h1>
+        <p>Phần này minh họa về Selectors, Box Model, Inheritance & Cascade.</p>
+    </header>
+
+    <main>
+        <section id="box-model" class="container">
+            <h2>1. Box Model</h2>
+            <div class="box">
+                <p>Tôi là một hộp (box). Tôi có margin, border, padding, và nội dung (content).</p>
+            </div>
+        </section>
+
+        <section id="selectors" class="container">
+            <h2>2. Selectors & Cascade</h2>
+            <p class="highlight text-primary">Đoạn văn này sử dụng class selector để đôi màu chữ.</p>
+            <p id="special-text">Đoạn văn này có ID selector, độ ưu tiên cao hơn class.</p>
+            <ul>
+                <li>Mục 1</li>
+                <li>Mục 2</li>
+                <li>Mục 3</li>
+            </ul>
+        </section>
+
+        <section id="inheritance" class="container text-center">
+            <h2>3. Inheritance</h2>
+            <p>Đoạn văn này thừa kế căn giữa (text-align: center) từ thẻ section chứa nó.</p>
+        </section>
+    </main>
+</body>
+</html>
